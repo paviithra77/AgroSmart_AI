@@ -1,0 +1,331 @@
+[
+  {
+    "category": "Fruits",
+    "crop": "Apple",
+    "disease": "Apple Scab",
+    "status": "Diseased",
+    "label": "apple___apple_scab"
+  },
+  {
+    "category": "Fruits",
+    "crop": "Apple",
+    "disease": "Black Rot",
+    "status": "Diseased",
+    "label": "apple___black_rot"
+  },
+  {
+    "category": "Fruits",
+    "crop": "Apple",
+    "disease": "Cedar Apple Rust",
+    "status": "Diseased",
+    "label": "apple___cedar_apple_rust"
+  },
+  {
+    "category": "Fruits",
+    "crop": "Apple",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "label": "apple___healthy"
+  },
+  {
+    "category": "Fruits",
+    "crop": "Grape",
+    "disease": "Black Rot",
+    "status": "Diseased",
+    "label": "grape___black_rot"
+  },
+  {
+    "category": "Fruits",
+    "crop": "Grape",
+    "disease": "Esca (Black Measles)",
+    "status": "Diseased",
+    "label": "grape___esca"
+  },
+  {
+    "category": "Fruits",
+    "crop": "Grape",
+    "disease": "Leaf Blight",
+    "status": "Diseased",
+    "label": "grape___leaf_blight"
+  },
+  {
+    "category": "Fruits",
+    "crop": "Grape",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "label": "grape___healthy"
+  },
+  {
+    "category": "Fruits",
+    "crop": "Orange",
+    "disease": "Citrus Greening (Huanglongbing)",
+    "status": "Diseased",
+    "label": "orange___citrus_greening"
+  },
+  {
+    "category": "Fruits",
+    "crop": "Peach",
+    "disease": "Bacterial Spot",
+    "status": "Diseased",
+    "label": "peach___bacterial_spot"
+  },
+  {
+    "category": "Fruits",
+    "crop": "Peach",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "label": "peach___healthy"
+  },
+  {
+    "category": "Fruits",
+    "crop": "Strawberry",
+    "disease": "Leaf Scorch",
+    "status": "Diseased",
+    "label": "strawberry___leaf_scorch"
+  },
+  {
+    "category": "Fruits",
+    "crop": "Strawberry",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "label": "strawberry___healthy"
+  },
+  {
+    "category": "Vegetables",
+    "crop": "Tomato",
+    "disease": "Bacterial Spot",
+    "status": "Diseased",
+    "label": "tomato___bacterial_spot"
+  },
+  {
+    "category": "Vegetables",
+    "crop": "Tomato",
+    "disease": "Early Blight",
+    "status": "Diseased",
+    "label": "tomato___early_blight"
+  },
+  {
+    "category": "Vegetables",
+    "crop": "Tomato",
+    "disease": "Late Blight",
+    "status": "Diseased",
+    "label": "tomato___late_blight"
+  },
+  {
+    "category": "Vegetables",
+    "crop": "Tomato",
+    "disease": "Leaf Mold",
+    "status": "Diseased",
+    "label": "tomato___leaf_mold"
+  },
+  {
+    "category": "Vegetables",
+    "crop": "Tomato",
+    "disease": "Septoria Leaf Spot",
+    "status": "Diseased",
+    "label": "tomato___septoria_leaf_spot"
+  },
+  {
+    "category": "Vegetables",
+    "crop": "Tomato",
+    "disease": "Spider Mites",
+    "status": "Diseased",
+    "label": "tomato___spider_mites"
+  },
+  {
+    "category": "Vegetables",
+    "crop": "Tomato",
+    "disease": "Target Spot",
+    "status": "Diseased",
+    "label": "tomato___target_spot"
+  },
+  {
+    "category": "Vegetables",
+    "crop": "Tomato",
+    "disease": "Yellow Leaf Curl Virus",
+    "status": "Diseased",
+    "label": "tomato___yellow_leaf_curl_virus"
+  },
+  {
+    "category": "Vegetables",
+    "crop": "Tomato",
+    "disease": "Mosaic Virus",
+    "status": "Diseased",
+    "label": "tomato___mosaic_virus"
+  },
+  {
+    "category": "Vegetables",
+    "crop": "Tomato",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "label": "tomato___healthy"
+  },
+  {
+    "category": "Vegetables",
+    "crop": "Potato",
+    "disease": "Early Blight",
+    "status": "Diseased",
+    "label": "potato___early_blight"
+  },
+  {
+    "category": "Vegetables",
+    "crop": "Potato",
+    "disease": "Late Blight",
+    "status": "Diseased",
+    "label": "potato___late_blight"
+  },
+  {
+    "category": "Vegetables",
+    "crop": "Potato",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "label": "potato___healthy"
+  },
+  {
+    "category": "Vegetables",
+    "crop": "Chilli / Pepper",
+    "disease": "Bacterial Spot",
+    "status": "Diseased",
+    "label": "pepper___bacterial_spot"
+  },
+  {
+    "category": "Vegetables",
+    "crop": "Chilli / Pepper",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "label": "pepper___healthy"
+  },
+  {
+    "category": "Vegetables",
+    "crop": "Brinjal",
+    "disease": "Phomopsis Blight",
+    "status": "Diseased",
+    "label": "brinjal___phomopsis_blight"
+  },
+  {
+    "category": "Vegetables",
+    "crop": "Brinjal",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "label": "brinjal___healthy"
+  },
+  {
+    "category": "Leafy Vegetables",
+    "crop": "Spinach",
+    "disease": "Downy Mildew",
+    "status": "Diseased",
+    "label": "spinach___downy_mildew"
+  },
+  {
+    "category": "Leafy Vegetables",
+    "crop": "Spinach",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "label": "spinach___healthy"
+  },
+  {
+    "category": "Leafy Vegetables",
+    "crop": "Mint",
+    "disease": "Rust",
+    "status": "Diseased",
+    "label": "mint___rust"
+  },
+  {
+    "category": "Leafy Vegetables",
+    "crop": "Mint",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "label": "mint___healthy"
+  },
+  {
+    "category": "Leafy Vegetables",
+    "crop": "Lettuce",
+    "disease": "Downy Mildew",
+    "status": "Diseased",
+    "label": "lettuce___downy_mildew"
+  },
+  {
+    "category": "Leafy Vegetables",
+    "crop": "Lettuce",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "label": "lettuce___healthy"
+  },
+  {
+    "category": "Field Crops & Grains",
+    "crop": "Rice",
+    "disease": "Bacterial Leaf Blight",
+    "status": "Diseased",
+    "label": "rice___bacterial_leaf_blight"
+  },
+  {
+    "category": "Field Crops & Grains",
+    "crop": "Rice",
+    "disease": "Brown Spot",
+    "status": "Diseased",
+    "label": "rice___brown_spot"
+  },
+  {
+    "category": "Field Crops & Grains",
+    "crop": "Rice",
+    "disease": "Leaf Smut",
+    "status": "Diseased",
+    "label": "rice___leaf_smut"
+  },
+  {
+    "category": "Field Crops & Grains",
+    "crop": "Rice",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "label": "rice___healthy"
+  },
+  {
+    "category": "Field Crops & Grains",
+    "crop": "Corn / Maize",
+    "disease": "Common Rust",
+    "status": "Diseased",
+    "label": "corn___common_rust"
+  },
+  {
+    "category": "Field Crops & Grains",
+    "crop": "Corn / Maize",
+    "disease": "Gray Leaf Spot",
+    "status": "Diseased",
+    "label": "corn___gray_leaf_spot"
+  },
+  {
+    "category": "Field Crops & Grains",
+    "crop": "Corn / Maize",
+    "disease": "Northern Leaf Blight",
+    "status": "Diseased",
+    "label": "corn___northern_leaf_blight"
+  },
+  {
+    "category": "Field Crops & Grains",
+    "crop": "Corn / Maize",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "label": "corn___healthy"
+  },
+  {
+    "category": "Field Crops & Grains",
+    "crop": "Wheat",
+    "disease": "Stripe Rust",
+    "status": "Diseased",
+    "label": "wheat___stripe_rust"
+  },
+  {
+    "category": "Field Crops & Grains",
+    "crop": "Wheat",
+    "disease": "Leaf Rust",
+    "status": "Diseased",
+    "label": "wheat___leaf_rust"
+  },
+  {
+    "category": "Field Crops & Grains",
+    "crop": "Wheat",
+    "disease": "Healthy",
+    "status": "Healthy",
+    "label": "wheat___healthy"
+  }
+]

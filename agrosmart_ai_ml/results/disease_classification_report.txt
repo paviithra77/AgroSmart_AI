@@ -1,0 +1,41 @@
+                              precision    recall  f1-score   support
+
+          Apple___Apple_scab       0.00      0.00      0.00         5
+           Apple___Black_rot       0.00      0.00      0.00        10
+    Apple___Cedar_apple_rust       0.00      0.00      0.00         7
+             Apple___healthy       0.00      0.00      0.00         7
+ Banana___Sigatoka_leaf_spot       0.00      0.00      0.00         7
+            Banana___healthy       0.00      0.00      0.00         7
+   Cotton___Bacterial_blight       0.00      0.00      0.00         7
+            Cotton___healthy       0.00      0.00      0.00         8
+          Grapes___Black_rot       0.00      0.00      0.00         8
+ Grapes___Esca_black_measles       0.00      0.00      0.00         2
+            Grapes___healthy       0.00      0.00      0.00         6
+         Maize___Common_rust       0.00      0.00      0.00         6
+Maize___Northern_leaf_blight       0.00      0.00      0.00         3
+             Maize___healthy       0.00      0.00      0.00         8
+         Mango___Anthracnose       0.00      0.00      0.00         8
+             Mango___healthy       0.00      0.00      0.00         3
+    Orange___Citrus_greening       0.00      0.00      0.00         3
+            Orange___healthy       0.00      0.00      0.00         2
+       Potato___Early_blight       0.00      0.00      0.00         3
+        Potato___Late_blight       0.00      0.00      0.00         9
+            Potato___healthy       0.00      0.00      0.00        10
+     Rice___Bacterial_blight       0.00      0.00      0.00         7
+                Rice___Blast       0.00      0.00      0.00         7
+           Rice___Brown_spot       0.00      0.00      0.00        10
+              Rice___healthy       0.05      1.00      0.10        12
+         Spinach___Leaf_spot       0.00      0.00      0.00         4
+           Spinach___healthy       0.00      0.00      0.00         3
+     Tomato___Bacterial_spot       0.00      0.00      0.00         6
+       Tomato___Early_blight       0.00      0.00      0.00        10
+        Tomato___Late_blight       0.00      0.00      0.00         4
+          Tomato___Leaf_mold       0.00      0.00      0.00        11
+            Tomato___healthy       0.00      0.00      0.00        10
+           Wheat___Leaf_rust       0.00      0.00      0.00         3
+            Wheat___Septoria       0.00      0.00      0.00         3
+             Wheat___healthy       0.00      0.00      0.00         7
+
+                    accuracy                           0.05       226
+                   macro avg       0.00      0.03      0.00       226
+                weighted avg       0.00      0.05      0.01       226

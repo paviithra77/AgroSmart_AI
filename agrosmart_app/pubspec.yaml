@@ -1,0 +1,63 @@
+name: agrosmart_app
+description: "AgroSmart AI - Precision Agriculture & Intelligent Crop Health Platform."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management & Utilities
+  provider: ^6.1.2
+  intl: ^0.20.2
+  shared_preferences: ^2.2.3
+
+  # Offline Persistence & Database
+  sqflite: ^2.3.2
+  path: ^1.9.0
+
+  # Networking & APIs (Open-Meteo, AGMARKNET / data.gov.in)
+  http: ^1.2.1
+
+  # On-Device AI & Machine Learning
+  tflite_flutter: ^0.12.1
+  image: ^4.1.7
+
+  # Camera & Media
+  image_picker: ^1.0.7
+
+  # Geolocation & GPS
+  geolocator: ^11.0.0
+  geocoding: ^3.0.0
+
+  # Multilingual Text-to-Speech
+  flutter_tts: ^4.0.2
+
+  # Report Generation & Printing
+  pdf: ^3.10.8
+  printing: ^5.12.0
+
+  # Modern UI & Charts
+  fl_chart: ^0.66.2
+  google_fonts: ^6.1.0
+  firebase_core: ^3.12.0
+  firebase_auth: ^5.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/models/
+    - assets/images/
+    - assets/data/
+    - assets/icons/

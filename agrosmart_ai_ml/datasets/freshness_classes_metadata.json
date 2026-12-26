@@ -1,0 +1,146 @@
+[
+  {
+    "category": "Fruits",
+    "produce": "Apple",
+    "grade": "Fresh",
+    "label": "fresh_apple"
+  },
+  {
+    "category": "Fruits",
+    "produce": "Apple",
+    "grade": "Rotten",
+    "label": "rotten_apple"
+  },
+  {
+    "category": "Fruits",
+    "produce": "Banana",
+    "grade": "Fresh",
+    "label": "fresh_banana"
+  },
+  {
+    "category": "Fruits",
+    "produce": "Banana",
+    "grade": "Rotten",
+    "label": "rotten_banana"
+  },
+  {
+    "category": "Fruits",
+    "produce": "Orange",
+    "grade": "Fresh",
+    "label": "fresh_orange"
+  },
+  {
+    "category": "Fruits",
+    "produce": "Orange",
+    "grade": "Rotten",
+    "label": "rotten_orange"
+  },
+  {
+    "category": "Fruits",
+    "produce": "Mango",
+    "grade": "Fresh",
+    "label": "fresh_mango"
+  },
+  {
+    "category": "Fruits",
+    "produce": "Mango",
+    "grade": "Rotten",
+    "label": "rotten_mango"
+  },
+  {
+    "category": "Fruits",
+    "produce": "Strawberry",
+    "grade": "Fresh",
+    "label": "fresh_strawberry"
+  },
+  {
+    "category": "Fruits",
+    "produce": "Strawberry",
+    "grade": "Rotten",
+    "label": "rotten_strawberry"
+  },
+  {
+    "category": "Vegetables",
+    "produce": "Tomato",
+    "grade": "Fresh",
+    "label": "fresh_tomato"
+  },
+  {
+    "category": "Vegetables",
+    "produce": "Tomato",
+    "grade": "Rotten",
+    "label": "rotten_tomato"
+  },
+  {
+    "category": "Vegetables",
+    "produce": "Potato",
+    "grade": "Fresh",
+    "label": "fresh_potato"
+  },
+  {
+    "category": "Vegetables",
+    "produce": "Potato",
+    "grade": "Rotten",
+    "label": "rotten_potato"
+  },
+  {
+    "category": "Vegetables",
+    "produce": "Carrot",
+    "grade": "Fresh",
+    "label": "fresh_carrot"
+  },
+  {
+    "category": "Vegetables",
+    "produce": "Carrot",
+    "grade": "Rotten",
+    "label": "rotten_carrot"
+  },
+  {
+    "category": "Vegetables",
+    "produce": "Cucumber",
+    "grade": "Fresh",
+    "label": "fresh_cucumber"
+  },
+  {
+    "category": "Vegetables",
+    "produce": "Cucumber",
+    "grade": "Rotten",
+    "label": "rotten_cucumber"
+  },
+  {
+    "category": "Vegetables",
+    "produce": "Capsicum",
+    "grade": "Fresh",
+    "label": "fresh_capsicum"
+  },
+  {
+    "category": "Vegetables",
+    "produce": "Capsicum",
+    "grade": "Rotten",
+    "label": "rotten_capsicum"
+  },
+  {
+    "category": "Leafy Vegetables",
+    "produce": "Spinach",
+    "grade": "Fresh",
+    "label": "fresh_spinach"
+  },
+  {
+    "category": "Leafy Vegetables",
+    "produce": "Spinach",
+    "grade": "Rotten",
+    "label": "rotten_spinach"
+  },
+  {
+    "category": "Leafy Vegetables",
+    "produce": "Coriander",
+    "grade": "Fresh",
+    "label": "fresh_coriander"
+  },
+  {
+    "category": "Leafy Vegetables",
+    "produce": "Coriander",
+    "grade": "Rotten",
+    "label": "rotten_coriander"
+  }
+]

@@ -1,0 +1,9 @@
+Fresh_Fruit
+Fresh_Leafy_Green
+Fresh_Vegetable
+Moderately_Fresh_Fruit
+Moderately_Fresh_Leafy_Green
+Moderately_Fresh_Vegetable
+Rotten_Fruit
+Rotten_Leafy_Green
+Rotten_Vegetable

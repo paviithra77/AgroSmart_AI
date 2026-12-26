@@ -1,0 +1,15 @@
+                              precision    recall  f1-score   support
+
+                 Fresh_Fruit       0.00      0.00      0.00         9
+           Fresh_Leafy_Green       0.00      0.00      0.00         6
+             Fresh_Vegetable       0.00      0.00      0.00        12
+      Moderately_Fresh_Fruit       0.00      0.00      0.00         5
+Moderately_Fresh_Leafy_Green       0.00      0.00      0.00         4
+  Moderately_Fresh_Vegetable       0.12      1.00      0.21         8
+                Rotten_Fruit       0.00      0.00      0.00         6
+          Rotten_Leafy_Green       0.00      0.00      0.00         6
+            Rotten_Vegetable       0.00      0.00      0.00        11
+
+                    accuracy                           0.12        67
+                   macro avg       0.01      0.11      0.02        67
+                weighted avg       0.01      0.12      0.03        67
